@@ -15,6 +15,7 @@ buildNumber.properties
 # Do NOT ignore .mvn/wrapper/* if you want to include the wrapper in the repo
 
 # IntelliJ IDEA
+/src/test/
 /.idea/
 *.iml
 *.iws

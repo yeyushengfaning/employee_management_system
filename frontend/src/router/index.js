@@ -9,6 +9,7 @@ const Emps = () => import('../views/Emps.vue')
 const Depts = () => import('../views/Depts.vue')
 const Logs = () => import('../views/Logs.vue')
 const Reports = () => import('../views/Reports.vue')
+const Agent = () => import('../views/Agent.vue')
 
 const routes = [
   { path: '/login', component: Login },
@@ -20,7 +21,8 @@ const routes = [
       { path: 'emps', component: Emps },
       { path: 'depts', component: Depts },
       { path: 'logs', component: Logs },
-      { path: 'reports', component: Reports }
+      { path: 'reports', component: Reports },
+      { path: 'agent', component: Agent }
     ]
   }
 ]

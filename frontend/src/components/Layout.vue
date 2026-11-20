@@ -8,6 +8,7 @@
         <el-menu-item index="/depts">部门管理</el-menu-item>
         <el-menu-item index="/logs">操作日志</el-menu-item>
         <el-menu-item index="/reports">报表</el-menu-item>
+        <el-menu-item index="/agent">nl2sql</el-menu-item>
       </el-menu>
     </el-aside>
     <el-container>

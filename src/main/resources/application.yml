@@ -32,3 +32,8 @@ logging:
   level:
     root: INFO
     com.yeyu: DEBUG
+
+#LLM api-key配置
+agent:
+  deepseek:
+    api-key: ${DEEPSEEK_API_KEY:}
