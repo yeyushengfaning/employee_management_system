@@ -13,7 +13,9 @@ import org.springframework.stereotype.Service;
 import javax.sql.DataSource;
 import java.sql.*;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
 @Service
 public class AgentServiceImpl implements AgentService {
@@ -83,10 +85,10 @@ public class AgentServiceImpl implements AgentService {
                 List<String> cols = new ArrayList<>(n);
                 for (int i = 1; i <= n; i++) cols.add(md.getColumnLabel(i));
 
-                List<List<Object>> rows = new ArrayList<>();
+                List<Map<String, Object>> rows = new ArrayList<>();
                 while (rs.next()) {
-                    List<Object> row = new ArrayList<>(n);
-                    for (int i = 1; i <= n; i++) row.add(normalize(rs.getObject(i)));
+                    Map<String, Object> row = new LinkedHashMap<>();
+                    for (int i = 1; i <= n; i++) row.put(md.getColumnLabel(i), normalize(rs.getObject(i)));
                     rows.add(row);
                 }
 
