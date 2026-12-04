@@ -3,7 +3,7 @@ package com.yeyu.controller;
 import com.yeyu.service.AgentService;
 import com.yeyu.agent.ChatRequest;
 import com.yeyu.pojo.Result;
-import org.springframework.beans.factory.annotation.Autowired;
+import jakarta.annotation.Resource;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/agent")
 public class AgentController {
 
-    @Autowired
+    @Resource
     private AgentService agentService;
 
     @PostMapping("/chat")
